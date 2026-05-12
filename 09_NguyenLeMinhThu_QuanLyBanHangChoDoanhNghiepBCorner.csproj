@@ -1,0 +1,374 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F9C1944D-FF59-4D06-AEA8-F6433638F8C9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>_09_NguyenLeMinhThu_QuanLyBanHangChoDoanhNghiepBCorner</RootNamespace>
+    <AssemblyName>09_NguyenLeMinhThu_QuanLyBanHangChoDoanhNghiepBCorner</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BanHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BanHang.Designer.cs">
+      <DependentUpon>BanHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BCDoanhThuTheoNam.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BCDoanhThuTheoNam.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BCDoanhThuTheoNgay.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BCDoanhThuTheoNgay.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BCDoanhThuTheoThang.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BCDoanhThuTheoThang.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BCDTTheoNam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BCDTTheoNam.Designer.cs">
+      <DependentUpon>BCDTTheoNam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BCDTTheoNgay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BCDTTheoNgay.Designer.cs">
+      <DependentUpon>BCDTTheoNgay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BCDTTheoThang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BCDTTheoThang.Designer.cs">
+      <DependentUpon>BCDTTheoThang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DangNhap.Designer.cs">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DoiMatKhau.Designer.cs">
+      <DependentUpon>DoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HD.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HD.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="HoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HoaDon.Designer.cs">
+      <DependentUpon>HoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HoTro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HoTro.Designer.cs">
+      <DependentUpon>HoTro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KetNoi.cs" />
+    <Compile Include="LogHelper.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QuanLyCH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyCH.Designer.cs">
+      <DependentUpon>QuanLyCH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyDanhMuc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyDanhMuc.Designer.cs">
+      <DependentUpon>QuanLyDanhMuc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyKH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyKH.Designer.cs">
+      <DependentUpon>QuanLyKH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyKM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyKM.Designer.cs">
+      <DependentUpon>QuanLyKM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyNCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyNCC.Designer.cs">
+      <DependentUpon>QuanLyNCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyNV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyNV.Designer.cs">
+      <DependentUpon>QuanLyNV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLySP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLySP.Designer.cs">
+      <DependentUpon>QuanLySP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyTK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanLyTK.Designer.cs">
+      <DependentUpon>QuanLyTK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanTriHT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanTriHT.Designer.cs">
+      <DependentUpon>QuanTriHT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanTriVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanTriVien.Designer.cs">
+      <DependentUpon>QuanTriVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuenMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuenMatKhau.Designer.cs">
+      <DependentUpon>QuenMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThanhToan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThanhToan.Designer.cs">
+      <DependentUpon>ThanhToan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongKe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThongKe.Designer.cs">
+      <DependentUpon>ThongKe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThuNgan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThuNgan.Designer.cs">
+      <DependentUpon>ThuNgan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TimKiemSP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TimKiemSP.Designer.cs">
+      <DependentUpon>TimKiemSP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TraCuuCa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TraCuuCa.Designer.cs">
+      <DependentUpon>TraCuuCa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TraCuuHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TraCuuHoaDon.Designer.cs">
+      <DependentUpon>TraCuuHoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TroGiup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TroGiup.Designer.cs">
+      <DependentUpon>TroGiup.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BanHang.resx">
+      <DependentUpon>BanHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BCDoanhThuTheoNam.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BCDoanhThuTheoNam.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BCDoanhThuTheoNgay.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BCDoanhThuTheoNgay.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BCDoanhThuTheoThang.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BCDoanhThuTheoThang.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BCDTTheoNam.resx">
+      <DependentUpon>BCDTTheoNam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BCDTTheoNgay.resx">
+      <DependentUpon>BCDTTheoNgay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BCDTTheoThang.resx">
+      <DependentUpon>BCDTTheoThang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DangNhap.resx">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DoiMatKhau.resx">
+      <DependentUpon>DoiMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>HD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HoaDon.resx">
+      <DependentUpon>HoaDon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HoTro.resx">
+      <DependentUpon>HoTro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="QuanLyCH.resx">
+      <DependentUpon>QuanLyCH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyDanhMuc.resx">
+      <DependentUpon>QuanLyDanhMuc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyKH.resx">
+      <DependentUpon>QuanLyKH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyKM.resx">
+      <DependentUpon>QuanLyKM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyNCC.resx">
+      <DependentUpon>QuanLyNCC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyNV.resx">
+      <DependentUpon>QuanLyNV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLySP.resx">
+      <DependentUpon>QuanLySP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanLyTK.resx">
+      <DependentUpon>QuanLyTK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanTriHT.resx">
+      <DependentUpon>QuanTriHT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuanTriVien.resx">
+      <DependentUpon>QuanTriVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuenMatKhau.resx">
+      <DependentUpon>QuenMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThanhToan.resx">
+      <DependentUpon>ThanhToan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongKe.resx">
+      <DependentUpon>ThongKe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThuNgan.resx">
+      <DependentUpon>ThuNgan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TimKiemSP.resx">
+      <DependentUpon>TimKiemSP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TraCuuCa.resx">
+      <DependentUpon>TraCuuCa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TraCuuHoaDon.resx">
+      <DependentUpon>TraCuuHoaDon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TroGiup.resx">
+      <DependentUpon>TroGiup.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pink and Cream Minimalist Elegant February Calendar Organizer Desktop Wallpaper.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pink and Cream Minimalist Elegant February Calendar Organizer Desktop Wallpaper %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1594157-200.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\0f73a5fca4df0d43bb112eb6ec239dc7-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

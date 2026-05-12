@@ -1,0 +1,1438 @@
+﻿--- Nhật ký hệ thống tạo: 24/11/2025 00:51:31 ---
+24/11/2025 00:51:37 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 00:52:09 - Người dùng đã thoát chương trình.
+24/11/2025 00:52:09 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 00:53:13 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 00:54:09 - Người dùng 'hoangtuan' Xử lý yêu cầu của 'builan' - 'Không thể thêm mới nhà cung cấp, báo lỗi trùng mã'
+24/11/2025 00:57:05 - [hoangtuan] đã thêm tài khoản mới: nguyentrung (Nhân viên: TN06, Quyền: Nhân viên thu ngân)
+24/11/2025 00:57:27 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyentrung', Quyen='', MaNV=''
+24/11/2025 00:59:17 - [hoangtuan] đã sửa tài khoản 'nguyentrung' (Nhân viên: TN06, Quyền: Nhân viên thu ngân)
+24/11/2025 01:03:02 - [hoangtuan] đã xóa tài khoản: nguyentrung
+24/11/2025 01:03:50 - Người dùng đã thoát chương trình.
+24/11/2025 01:03:50 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:07:16 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 01:07:25 - Tài khoản 'builan' đã đổi mật khẩu thành công.
+24/11/2025 01:07:33 - Tài khoản 'builan' đã đổi mật khẩu thành công.
+24/11/2025 01:07:34 - [builan] đã đăng xuất khỏi hệ thống.
+24/11/2025 01:07:41 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 01:07:52 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+24/11/2025 01:08:00 - Người dùng đã thoát chương trình.
+24/11/2025 01:08:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:08:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:13:51 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 01:13:59 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251124_011353.bak
+24/11/2025 01:14:13 - User 'hoangtuan' đã PHỤC HỒI dữ liệu từ file: C:\Backup\BCorner_20251124_011353.bak
+24/11/2025 01:14:47 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 22:00:00
+24/11/2025 01:17:26 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251124_011626.bak
+24/11/2025 01:20:00 - Người dùng đã thoát chương trình.
+24/11/2025 01:20:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:21:16 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 01:22:13 - User 'hoangtuan' đã PHỤC HỒI dữ liệu từ file: C:\Backup\BCorner_20251124_011626.bak
+24/11/2025 01:22:18 - Người dùng đã thoát chương trình.
+24/11/2025 01:22:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:24:08 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 01:24:25 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 22:00:00
+24/11/2025 01:25:33 - User 'hoangtuan' đã PHỤC HỒI dữ liệu từ file: C:\Backup\BCorner_20251124_011626.bak
+24/11/2025 01:28:32 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 22:00:00
+24/11/2025 01:30:59 - Người dùng đã thoát chương trình.
+24/11/2025 01:30:59 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:53:50 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 01:54:08 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 22:00:00
+24/11/2025 01:54:11 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+24/11/2025 01:54:17 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 01:54:20 - Người dùng đã thoát chương trình.
+24/11/2025 01:54:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:54:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 01:58:21 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+24/11/2025 01:58:36 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 22:00:00
+24/11/2025 01:59:04 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 23:00:00
+24/11/2025 02:02:54 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+24/11/2025 02:03:02 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 02:04:31 - Người dùng đã thoát chương trình.
+24/11/2025 02:04:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 02:04:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 02:05:50 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 02:08:49 - [builan] đã sửa NCC NCC00048: Tên: 'Nguyệt Túi Xách' → 'Nguyệt Túi Xách Quảng Châu', Địa chỉ: '55/10/18 Thành Mỹ, Phường Tân Hòa, TP.HCM' → '55/10/18 Thành Mỹ, Phường Tân Hòa, TP.HCM', SĐT: '0974810180' → '0974810180', Hợp tác: 'True' → 'True'
+24/11/2025 02:11:02 - [builan] đã xóa nhà cung cấp NCC00048 - Nguyệt Túi Xách Quảng Châu
+24/11/2025 02:14:18 - [builan] đã sửa danh mục 'THIEP' → 'THIEP': Tên: 'Thiệp giấy' → 'Thiệp giấy', Mô tả: 'Thiệp sinh nhật, thiệp chúc mừng,...' → ''
+24/11/2025 02:16:35 - [builan] đã sửa danh mục 'THIEP' → 'THIEP': Tên: 'Thiệp giấy' → 'Thiệp giấy', Mô tả: '' → 'Thiệp sinh nhật, thiệp chúc mừng,...'
+24/11/2025 02:20:16 - [builan] đã xóa danh mục: THIEP - Thiệp giấy
+24/11/2025 02:22:02 - Người dùng đã thoát chương trình.
+24/11/2025 02:22:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 02:24:20 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 02:27:07 - [builan] Cập nhật sản phẩm: NHAN0006 - Nhẫn hạt cườm trong suốt hoa màu - VANG
+24/11/2025 02:31:47 - [builan] Xóa sản phẩm: NHAN0006 - Nhẫn hạt cườm trong suốt hoa màu - VANG
+24/11/2025 02:31:48 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+24/11/2025 02:38:11 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 02:38:12 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+24/11/2025 02:39:55 - Người dùng builan đã sửa CTKM: M0001
+24/11/2025 02:44:40 - Người dùng builan đã xóa CTKM: M0007
+24/11/2025 02:44:42 - Người dùng đã thoát chương trình.
+24/11/2025 02:44:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 02:47:46 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 02:47:56 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 03/01/2025
+24/11/2025 02:48:08 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 02:48:29 - Người dùng đã thoát chương trình.
+24/11/2025 02:48:29 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:03:55 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:03:55 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:04:51 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:04:55 - Mở ca mới: Ma_Ca=00034, Ma_Nv=TN01, Tg_BatDau=24/11/2025 3:04:55 AM, Tg_KetThuc=NULL, DoanhThu=NULL
+24/11/2025 03:07:15 - Hóa đơn HD0000120 đã được lập bởi nhân viên Hương (Mã ca: 00034, Khách hàng: Khách vãng lai, Tổng tiền: 27,000, Hình thức: Tiền mặt)
+24/11/2025 03:17:40 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:18:40 - Hóa đơn HD0000120 đã được lập bởi nhân viên Hương (Mã ca: 00034, Khách hàng: Khách vãng lai, Tổng tiền: 22,500, Hình thức: MoMo)
+24/11/2025 03:27:57 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:28:13 - Người dùng đã thoát chương trình.
+24/11/2025 03:28:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:32:18 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:32:44 - Người dùng đã thoát chương trình.
+24/11/2025 03:32:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:35:31 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:35:48 - Người dùng đã thoát chương trình.
+24/11/2025 03:35:48 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:46:53 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:47:07 - Người dùng đã thoát chương trình.
+24/11/2025 03:47:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:49:48 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:50:03 - Người dùng đã thoát chương trình.
+24/11/2025 03:50:03 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:53:54 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:54:04 - Người dùng đã thoát chương trình.
+24/11/2025 03:54:04 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:55:18 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:55:32 - Người dùng đã thoát chương trình.
+24/11/2025 03:55:32 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 03:56:32 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 03:57:09 - Người dùng đã thoát chương trình.
+24/11/2025 03:57:09 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 04:01:25 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:02:10 - Người dùng đã thoát chương trình.
+24/11/2025 04:02:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 04:03:47 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:04:15 - Hóa đơn HD0000120 đã được lập bởi nhân viên Hương (Mã ca: 00034, Khách hàng: Khách vãng lai, Tổng tiền: 55,250, Hình thức: Tiền mặt)
+24/11/2025 04:14:09 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 04:14:09 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 04:19:04 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:19:49 - Người dùng đã thoát chương trình.
+24/11/2025 04:19:49 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 04:25:20 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:26:52 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:27:27 - Người dùng đã thoát chương trình.
+24/11/2025 04:27:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 04:29:39 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:30:30 - Hóa đơn HD0000121 đã được lập bởi Hương (Ca: 00034, KH: Như, Tổng tiền: 45,000, PT: Tiền mặt)
+24/11/2025 04:35:09 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:38:55 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:44:33 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:45:13 - Người dùng đã thoát chương trình.
+24/11/2025 04:45:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 04:45:37 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:51:55 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:52:13 - Hóa đơn HD0000123 đã được lập bởi nhân viên Hương (Mã ca: 00034, Khách hàng: Ánh, Tổng tiền: 25,000, Hình thức: Tiền mặt)
+24/11/2025 04:52:55 - Hóa đơn HD0000124 đã được lập bởi nhân viên Hương (Mã ca: 00034, Khách hàng: Anh, Tổng tiền: 22,500, Hình thức: MoMo)
+24/11/2025 04:59:38 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 04:59:55 - Hóa đơn HD0000125 đã được lập bởi nhân viên Hương (Mã ca: 00034, Khách hàng: Khách vãng lai, Tổng tiền: 22,500, Hình thức: Tiền mặt)
+24/11/2025 05:01:20 - Kết ca: Ma_Ca=00034, DoanhThu=204999.8000, Tg_KetThuc=24/11/2025 5:01:20 AM
+24/11/2025 05:01:26 - Người dùng đã thoát chương trình.
+24/11/2025 05:01:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:03:23 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 05:03:50 - Mở ca mới: Ma_Ca=00035, Ma_Nv=TN01, Tg_BatDau=24/11/2025 5:03:50 AM, Tg_KetThuc=NULL, DoanhThu=NULL
+24/11/2025 05:06:42 - Hóa đơn HD0000126 đã được lập bởi nhân viên Hương (Mã ca: 00035, Khách hàng: Ánh, Tổng tiền: 36,000, Hình thức: Tiền mặt)
+24/11/2025 05:06:46 - Người dùng đã thoát chương trình.
+24/11/2025 05:06:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:07:48 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 05:10:58 - Hóa đơn HD0000128 đã được lập bởi nhân viên Hương (Mã ca: 00035, Khách hàng: Như, Tổng tiền: 36,000, Hình thức: Tiền mặt)
+24/11/2025 05:11:00 - Người dùng đã thoát chương trình.
+24/11/2025 05:11:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:11:44 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 05:15:11 - Hóa đơn HD0000129 đã được lập bởi nhân viên Hương (Mã ca: 00035, Khách hàng: Minh, Tổng tiền: 36,000, Hình thức: Tiền mặt)
+24/11/2025 05:15:14 - Người dùng đã thoát chương trình.
+24/11/2025 05:15:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:16:26 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 05:16:46 - Người dùng đã thoát chương trình.
+24/11/2025 05:16:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:18:01 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 05:18:41 - Hóa đơn HD0000130 đã được lập bởi nhân viên Hương (Mã ca: 00035, Khách hàng: Nguyệt, Tổng tiền: 25,000, Hình thức: Tiền mặt)
+24/11/2025 05:19:04 - Người dùng đã thoát chương trình.
+24/11/2025 05:19:04 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:20:50 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:21:01 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 05:21:18 - Người dùng đã thoát chương trình.
+24/11/2025 05:21:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:23:37 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:23:45 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 05:25:14 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:25:24 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 05:25:39 - Người dùng đã thoát chương trình.
+24/11/2025 05:25:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:26:40 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:26:50 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 05:27:02 - Người dùng đã thoát chương trình.
+24/11/2025 05:27:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:27:40 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:27:41 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+24/11/2025 05:27:57 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 05:28:02 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 05:29:52 - Người dùng đã thoát chương trình.
+24/11/2025 05:29:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:33:37 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:33:45 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+24/11/2025 05:33:58 - Người dùng đã thoát chương trình.
+24/11/2025 05:33:58 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:35:02 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:35:10 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+24/11/2025 05:35:24 - Người dùng đã thoát chương trình.
+24/11/2025 05:35:24 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:36:20 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:36:28 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+24/11/2025 05:36:40 - Người dùng đã thoát chương trình.
+24/11/2025 05:36:40 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:37:31 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:37:39 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 05:38:38 - [builan] đã đăng xuất khỏi hệ thống.
+24/11/2025 05:38:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:38:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:38:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:39:01 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:39:10 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+24/11/2025 05:39:17 - Người dùng đã thoát chương trình.
+24/11/2025 05:39:17 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:41:52 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:42:00 - Người dùng 'builan' đã tạo báo cáo doanh thu NĂM: 2025
+24/11/2025 05:42:15 - Người dùng đã thoát chương trình.
+24/11/2025 05:42:15 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 05:42:39 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 05:42:47 - Người dùng 'builan' đã tạo báo cáo doanh thu NĂM: 2025
+24/11/2025 05:42:59 - Người dùng đã thoát chương trình.
+24/11/2025 05:42:59 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:09:47 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:09:57 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 15:12:13 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 15:13:09 - Người dùng đã thoát chương trình.
+24/11/2025 15:13:09 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:14:55 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:15:04 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+24/11/2025 15:15:22 - Người dùng 'builan' đã tạo báo cáo doanh thu NĂM: 2025
+24/11/2025 15:15:28 - Người dùng đã thoát chương trình.
+24/11/2025 15:15:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:16:21 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:16:28 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+24/11/2025 15:16:40 - Người dùng đã thoát chương trình.
+24/11/2025 15:16:40 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:17:24 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:17:43 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+24/11/2025 15:19:27 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+24/11/2025 15:19:40 - [builan] đã đăng xuất khỏi hệ thống.
+24/11/2025 15:19:48 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 15:19:55 - Kết ca: Ma_Ca=00035, DoanhThu=168999.5000, Tg_KetThuc=24/11/2025 3:19:55 PM
+24/11/2025 15:20:01 - Mở ca mới: Ma_Ca=00036, Ma_Nv=TN01, Tg_BatDau=24/11/2025 3:20:01 PM, Tg_KetThuc=NULL, DoanhThu=NULL
+24/11/2025 15:21:11 - Hóa đơn HD0000131 đã được lập bởi nhân viên Hương (Mã ca: 00036, Khách hàng: Nguyệt, Tổng tiền: 55,000, Hình thức: Tiền mặt)
+24/11/2025 15:21:37 - Người dùng đã thoát chương trình.
+24/11/2025 15:21:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:21:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:25:11 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:26:45 - Người dùng đã thoát chương trình.
+24/11/2025 15:26:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:27:32 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:27:44 - Người dùng đã thoát chương trình.
+24/11/2025 15:27:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:28:19 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:28:23 - [builan] đã đăng xuất khỏi hệ thống.
+24/11/2025 15:28:30 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+24/11/2025 15:28:34 - [builan] đã đăng xuất khỏi hệ thống.
+24/11/2025 15:28:41 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+24/11/2025 15:37:06 - Kết ca: Ma_Ca=00036, DoanhThu=54999.9000, Tg_KetThuc=24/11/2025 3:37:06 PM
+24/11/2025 15:37:10 - [nguyenhuong] đã đăng xuất khỏi hệ thống.
+24/11/2025 15:37:13 - Người dùng đã thoát chương trình.
+24/11/2025 15:37:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:37:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:37:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+24/11/2025 15:37:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:11:29 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+26/11/2025 15:11:31 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+26/11/2025 15:12:30 - [builan] ➕ Thêm chương trình KM M0007 - Sale toàn bộ cài tóc
+26/11/2025 15:12:33 - [builan] đã đăng xuất khỏi hệ thống.
+26/11/2025 15:12:43 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:12:46 - Mở ca mới: Ma_Ca=00037, Ma_Nv=TN01, Tg_BatDau=26/11/2025 3:12:46 PM, Tg_KetThuc=NULL, DoanhThu=NULL
+26/11/2025 15:13:53 - Hóa đơn HD0000132 đã được lập bởi nhân viên Hương (Mã ca: 00037, Khách hàng: Âu, Tổng tiền: 49,500, Hình thức: Tiền mặt)
+26/11/2025 15:14:38 - Hóa đơn HD0000133 đã được lập bởi nhân viên Hương (Mã ca: 00037, Khách hàng: Lan, Tổng tiền: 13,500, Hình thức: MoMo)
+26/11/2025 15:14:55 - Kết ca: Ma_Ca=00037, DoanhThu=62999.8000, Tg_KetThuc=26/11/2025 3:14:55 PM
+26/11/2025 15:15:21 - Mở ca mới: Ma_Ca=00038, Ma_Nv=TN01, Tg_BatDau=26/11/2025 3:15:21 PM, Tg_KetThuc=NULL, DoanhThu=NULL
+26/11/2025 15:16:16 - Hóa đơn HD0000134 đã được lập bởi nhân viên Hương (Mã ca: 00038, Khách hàng: Lan, Tổng tiền: 337,500, Hình thức: MoMo)
+26/11/2025 15:16:21 - Kết ca: Ma_Ca=00038, DoanhThu=337499.9000, Tg_KetThuc=26/11/2025 3:16:21 PM
+26/11/2025 15:16:33 - [nguyenhuong] đã đăng xuất khỏi hệ thống.
+26/11/2025 15:16:40 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:16:52 - Người dùng đã thoát chương trình.
+26/11/2025 15:16:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:16:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:16:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:18:35 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:18:44 - Mở ca mới: Ma_Ca=00039, Ma_Nv=TN01, Tg_BatDau=26/11/2025 3:18:44 PM, Tg_KetThuc=NULL, DoanhThu=NULL
+26/11/2025 15:19:22 - Khách hàng 0358938008 được cộng 1 điểm vì hóa đơn >= 200,000.
+26/11/2025 15:19:25 - Hóa đơn HD0000135 đã được lập bởi nhân viên Hương (Mã ca: 00039, Khách hàng: Lan, Tổng tiền: 225,000, Hình thức: MoMo)
+26/11/2025 15:21:06 - Hóa đơn HD0000136 đã được lập bởi nhân viên Hương (Mã ca: 00039, Khách hàng: Nguyệt, Tổng tiền: 25,000, Hình thức: MoMo)
+26/11/2025 15:21:21 - Người dùng đã thoát chương trình.
+26/11/2025 15:21:21 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:26:56 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:27:23 - Khách 0522848290 có 10 điểm dùng ưu đãi, reset điểm về 0.
+26/11/2025 15:27:23 - Khách 0522848290 được cộng 1 điểm vì hóa đơn >= 200000 đồng.
+26/11/2025 15:27:26 - Hóa đơn HD0000137 đã được lập bởi nhân viên Hương (Mã ca: 00039, Khách hàng: Tiên, Tổng tiền: 250,000, Hình thức: MoMo)
+26/11/2025 15:28:14 - Người dùng đã thoát chương trình.
+26/11/2025 15:28:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:31:11 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:31:39 - Khách 0359357009 có 10 điểm dùng ưu đãi, reset điểm về 0.
+26/11/2025 15:31:39 - Khách 0359357009 được cộng 1 điểm vì hóa đơn >= 200000 đồng.
+26/11/2025 15:31:42 - Hóa đơn HD0000138 đã được lập bởi nhân viên Hương (Mã ca: 00039, Khách hàng: Nguyệt, Tổng tiền: 256,500, Hình thức: MoMo)
+26/11/2025 15:32:18 - Người dùng đã thoát chương trình.
+26/11/2025 15:32:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:35:28 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:38:48 - Hóa đơn HD0000139 đã được lập bởi nhân viên Hương (Mã ca: 00039, Khách hàng: Lan, Tổng tiền: 67,500, Hình thức: Tiền mặt)
+26/11/2025 15:38:52 - Người dùng đã thoát chương trình.
+26/11/2025 15:38:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:39:28 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:40:48 - Hóa đơn HD0000141 đã được lập bởi nhân viên Hương (Mã ca: 00039, Khách hàng: Lan, Tổng tiền: 67,500, Hình thức: Tiền mặt)
+26/11/2025 15:40:49 - Người dùng đã thoát chương trình.
+26/11/2025 15:40:49 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:41:26 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+26/11/2025 15:42:15 - Hóa đơn HD0000142 đã được lập bởi nhân viên Hương (Mã ca: 00039, Khách hàng: Lan, Tổng tiền: 67,500, Hình thức: Tiền mặt)
+26/11/2025 15:45:22 - Kết ca: Ma_Ca=00039, DoanhThu=1026499.2100, Tg_KetThuc=26/11/2025 3:45:22 PM
+26/11/2025 15:48:17 - [nguyenhuong] đã đăng xuất khỏi hệ thống.
+26/11/2025 15:48:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:48:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+26/11/2025 15:48:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+27/11/2025 00:16:54 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+27/11/2025 00:19:47 - Người dùng 'nguyenhuong' đã cập nhật điểm khách hàng: SĐT=0358490774, Điểm mới=3
+27/11/2025 00:19:55 - Người dùng đã thoát chương trình.
+27/11/2025 00:19:55 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 17:05:24 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 17:05:24 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 18:00:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 18:00:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 18:48:26 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+29/11/2025 18:49:18 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251129_184914.bak
+29/11/2025 18:49:32 - User 'hoangtuan' đã PHỤC HỒI dữ liệu từ file: C:\Backup\BCorner_20251129_184914.bak
+29/11/2025 18:49:50 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+29/11/2025 18:49:56 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+29/11/2025 18:57:48 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+29/11/2025 19:00:44 - [builan] đã đăng xuất khỏi hệ thống.
+29/11/2025 19:00:53 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+29/11/2025 19:01:03 - Mở ca mới: Ma_Ca=00040, Ma_Nv=TN01, Tg_BatDau=29/11/2025 7:01:03 PM, Tg_KetThuc=NULL, DoanhThu=NULL
+29/11/2025 19:02:12 - Hóa đơn HD0000143 đã được lập bởi nhân viên Hương (Mã ca: 00040, Khách hàng: Minh, Tổng tiền: 45,000, Hình thức: Tiền mặt)
+29/11/2025 19:02:50 - [nguyenhuong] đã đăng xuất khỏi hệ thống.
+29/11/2025 19:04:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 19:04:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 19:04:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 19:04:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+29/11/2025 19:04:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 14:18:37 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+01/12/2025 14:18:47 - Người dùng đã thoát chương trình.
+01/12/2025 14:18:47 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 14:45:47 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 14:46:20 - Người dùng đã thoát chương trình.
+01/12/2025 14:46:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 14:47:47 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 14:48:07 - Người dùng đã thoát chương trình.
+01/12/2025 14:48:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 14:48:47 - Đăng nhập thất bại - Sai thông tin tài khoản: hoangtuan
+01/12/2025 14:48:51 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 14:49:27 - Người dùng đã thoát chương trình.
+01/12/2025 14:49:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 14:56:47 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:00:16 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:01:34 - Người dùng đã thoát chương trình.
+01/12/2025 15:01:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:02:29 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:02:36 - Người dùng đã thoát chương trình.
+01/12/2025 15:02:36 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:02:50 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:02:56 - Người dùng đã thoát chương trình.
+01/12/2025 15:02:56 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:03:13 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:03:20 - Người dùng đã thoát chương trình.
+01/12/2025 15:03:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:03:42 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:04:03 - Người dùng đã thoát chương trình.
+01/12/2025 15:04:03 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:04:27 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:04:41 - Người dùng đã thoát chương trình.
+01/12/2025 15:04:41 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:04:53 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:04:53 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:05:19 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:05:28 - Người dùng đã thoát chương trình.
+01/12/2025 15:05:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:05:44 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:05:50 - Người dùng đã thoát chương trình.
+01/12/2025 15:05:50 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:06:04 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:06:08 - Người dùng đã thoát chương trình.
+01/12/2025 15:06:08 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:06:23 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:06:57 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:07:26 - Người dùng đã thoát chương trình.
+01/12/2025 15:07:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:08:32 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:08:32 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:11:32 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:12:08 - Người dùng đã thoát chương trình.
+01/12/2025 15:12:08 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:13:21 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:14:40 - Người dùng đã thoát chương trình.
+01/12/2025 15:14:40 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:16:09 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:16:29 - Người dùng đã thoát chương trình.
+01/12/2025 15:16:29 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:17:39 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:18:06 - Người dùng đã thoát chương trình.
+01/12/2025 15:18:06 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:18:25 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:18:35 - Người dùng đã thoát chương trình.
+01/12/2025 15:18:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:18:52 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:21:47 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:22:05 - Người dùng đã thoát chương trình.
+01/12/2025 15:22:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:23:13 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:23:42 - Người dùng đã thoát chương trình.
+01/12/2025 15:23:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:24:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:24:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:24:38 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:24:52 - Người dùng đã thoát chương trình.
+01/12/2025 15:24:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:25:53 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:26:20 - Người dùng đã thoát chương trình.
+01/12/2025 15:26:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:28:46 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:29:02 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyenhuong', Quyen='', MaNV=''
+01/12/2025 15:29:34 - Người dùng đã thoát chương trình.
+01/12/2025 15:29:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:33:11 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:33:21 - Người dùng 'hoangtuan' đã sửa thông tin nhân viên TN01 - Nguyễn Thị Hương
+01/12/2025 15:33:47 - Người dùng đã thoát chương trình.
+01/12/2025 15:33:47 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:34:30 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:35:52 - Người dùng đã thoát chương trình.
+01/12/2025 15:35:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:43:08 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:43:16 - Người dùng 'hoangtuan' đã sửa thông tin nhân viên TN06 - Nguyễn Lê Trung
+01/12/2025 15:43:34 - Người dùng đã thoát chương trình.
+01/12/2025 15:43:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:43:50 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:43:54 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+01/12/2025 15:44:02 - Đăng nhập thất bại - Sai thông tin tài khoản: nguyennam
+01/12/2025 15:44:04 - Đăng nhập thất bại - Sai thông tin tài khoản: nguyennam
+01/12/2025 15:44:06 - Đăng nhập thất bại - Sai thông tin tài khoản: nguyennam
+01/12/2025 15:44:12 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:44:25 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='', Quyen='', MaNV='TN05'
+01/12/2025 15:44:38 - Người dùng 'hoangtuan' đã sửa thông tin nhân viên TN06 - Nguyễn Lê Trung
+01/12/2025 15:44:47 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='', Quyen='', MaNV='TN04'
+01/12/2025 15:44:50 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+01/12/2025 15:44:57 - Đăng nhập thành công - Tài khoản: daotam, Quyền: Nhân viên thu ngân
+01/12/2025 15:45:06 - Kết ca: Ma_Ca=00040, DoanhThu=44999.9000, Tg_KetThuc=01/12/2025 3:45:06 PM
+01/12/2025 15:45:10 - Người dùng đã thoát chương trình.
+01/12/2025 15:45:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:45:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:45:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:46:31 - Đăng nhập thành công - Tài khoản: daotam, Quyền: Nhân viên thu ngân
+01/12/2025 15:46:33 - Người dùng đã thoát chương trình.
+01/12/2025 15:46:33 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:49:14 - Đăng nhập thành công - Tài khoản: daotam, Quyền: Nhân viên thu ngân
+01/12/2025 15:49:15 - Người dùng đã thoát chương trình.
+01/12/2025 15:49:15 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:52:30 - Đăng nhập thành công - Tài khoản: daotam, Quyền: Nhân viên thu ngân
+01/12/2025 15:52:32 - Người dùng đã thoát chương trình.
+01/12/2025 15:52:32 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:52:43 - Đăng nhập thành công - Tài khoản: daotam, Quyền: Nhân viên thu ngân
+01/12/2025 15:52:45 - Người dùng đã thoát chương trình.
+01/12/2025 15:52:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:55:35 - Đăng nhập thất bại - Sai thông tin tài khoản: daotam
+01/12/2025 15:55:38 - Đăng nhập thất bại - Sai thông tin tài khoản: daotam
+01/12/2025 15:55:41 - Đăng nhập thành công - Tài khoản: daotam, Quyền: Nhân viên thu ngân
+01/12/2025 15:55:43 - Người dùng đã thoát chương trình.
+01/12/2025 15:55:43 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:58:38 - Đăng nhập thất bại - Nhân viên đã nghỉ làm: daotam
+01/12/2025 15:58:45 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 15:58:47 - Người dùng đã thoát chương trình.
+01/12/2025 15:58:47 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 15:59:53 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:00:04 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+01/12/2025 16:00:13 - Người dùng đã thoát chương trình.
+01/12/2025 16:00:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:01:42 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:01:49 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+01/12/2025 16:01:56 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyenhuong', Quyen='', MaNV=''
+01/12/2025 16:02:06 - Người dùng đã thoát chương trình.
+01/12/2025 16:02:06 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:03:42 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:03:48 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+01/12/2025 16:04:13 - Người dùng đã thoát chương trình.
+01/12/2025 16:04:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:06:33 - Người dùng 'hoangtuan' đã chọn chức năng Quên mật khẩu.
+01/12/2025 16:06:45 - Người dùng 'builan' đã gửi yêu cầu cấp lại mật khẩu (Mã NV: QL01, SDT: 0522985667) vào lúc 2025-12-01 16:06:45
+01/12/2025 16:06:50 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:07:07 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+01/12/2025 16:07:11 - Người dùng đã thoát chương trình.
+01/12/2025 16:07:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:07:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:07:50 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:07:59 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+01/12/2025 16:08:30 - Người dùng đã thoát chương trình.
+01/12/2025 16:08:30 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:10:00 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:10:17 - Người dùng đã thoát chương trình.
+01/12/2025 16:10:17 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:11:56 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:12:11 - Người dùng đã thoát chương trình.
+01/12/2025 16:12:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:13:30 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:13:41 - Người dùng đã thoát chương trình.
+01/12/2025 16:13:41 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:14:04 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:14:15 - Người dùng đã thoát chương trình.
+01/12/2025 16:14:15 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:14:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:14:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:14:40 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:14:52 - Người dùng đã thoát chương trình.
+01/12/2025 16:14:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:15:10 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:15:27 - Người dùng đã thoát chương trình.
+01/12/2025 16:15:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:21:51 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:22:11 - Người dùng đã thoát chương trình.
+01/12/2025 16:22:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:27:31 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:28:00 - Người dùng đã thoát chương trình.
+01/12/2025 16:28:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:29:20 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:29:42 - Người dùng đã thoát chương trình.
+01/12/2025 16:29:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:30:12 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:30:19 - Người dùng đã thoát chương trình.
+01/12/2025 16:30:19 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:30:38 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:30:46 - Người dùng đã thoát chương trình.
+01/12/2025 16:30:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:31:05 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:31:12 - Người dùng đã thoát chương trình.
+01/12/2025 16:31:12 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:35:18 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:35:40 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+01/12/2025 16:35:46 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='daotam', Quyen='', MaNV=''
+01/12/2025 16:36:01 - Người dùng 'hoangtuan' đã sửa thông tin nhân viên TN04 - Đào Minh Tâm
+01/12/2025 16:36:03 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+01/12/2025 16:36:08 - Đăng nhập thành công - Tài khoản: daotam, Quyền: Nhân viên thu ngân
+01/12/2025 16:36:11 - Người dùng đã thoát chương trình.
+01/12/2025 16:36:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:36:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:36:23 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:36:30 - Người dùng 'hoangtuan' đã sửa thông tin nhân viên TN04 - Đào Minh Tâm
+01/12/2025 16:36:32 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+01/12/2025 16:36:38 - Đăng nhập thất bại - Nhân viên đã nghỉ làm: daotam
+01/12/2025 16:36:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:36:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:36:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+01/12/2025 16:37:04 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+01/12/2025 16:37:30 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 22:00:00
+01/12/2025 16:37:33 - Người dùng đã thoát chương trình.
+01/12/2025 16:37:33 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:08:11 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:08:29 - Người dùng đã thoát chương trình.
+02/12/2025 02:08:29 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:11:13 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:11:31 - Người dùng đã thoát chương trình.
+02/12/2025 02:11:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:12:04 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:12:14 - Người dùng đã thoát chương trình.
+02/12/2025 02:12:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:13:49 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:13:55 - Người dùng đã thoát chương trình.
+02/12/2025 02:13:55 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:14:34 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:14:40 - Người dùng đã thoát chương trình.
+02/12/2025 02:14:40 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:15:14 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:15:21 - Người dùng đã thoát chương trình.
+02/12/2025 02:15:21 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:15:54 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:16:02 - Người dùng đã thoát chương trình.
+02/12/2025 02:16:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:17:03 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:17:08 - Người dùng đã thoát chương trình.
+02/12/2025 02:17:08 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:18:29 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:19:49 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:19:55 - Người dùng đã thoát chương trình.
+02/12/2025 02:19:55 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:20:17 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:20:27 - Người dùng đã thoát chương trình.
+02/12/2025 02:20:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:20:48 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:20:56 - Người dùng đã thoát chương trình.
+02/12/2025 02:20:56 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:21:14 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:21:26 - Người dùng đã thoát chương trình.
+02/12/2025 02:21:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:21:46 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:21:55 - Người dùng đã thoát chương trình.
+02/12/2025 02:21:55 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:22:14 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:22:20 - Người dùng đã thoát chương trình.
+02/12/2025 02:22:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:22:39 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:22:48 - Người dùng đã thoát chương trình.
+02/12/2025 02:22:48 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:23:11 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:23:20 - Người dùng đã thoát chương trình.
+02/12/2025 02:23:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:23:58 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:24:07 - Người dùng đã thoát chương trình.
+02/12/2025 02:24:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:24:28 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:24:37 - Người dùng đã thoát chương trình.
+02/12/2025 02:24:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:24:57 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:26:20 - Người dùng đã thoát chương trình.
+02/12/2025 02:26:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:26:50 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:27:18 - Người dùng đã thoát chương trình.
+02/12/2025 02:27:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:27:59 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:28:20 - Người dùng đã thoát chương trình.
+02/12/2025 02:28:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:28:42 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:28:51 - Người dùng đã thoát chương trình.
+02/12/2025 02:28:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:29:38 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:29:46 - Người dùng đã thoát chương trình.
+02/12/2025 02:29:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:30:12 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:30:21 - Người dùng đã thoát chương trình.
+02/12/2025 02:30:21 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:30:48 - Đăng nhập thất bại - Sai thông tin tài khoản: hoangtuan
+02/12/2025 02:30:52 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:32:18 - Người dùng đã thoát chương trình.
+02/12/2025 02:32:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:34:24 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:34:35 - Người dùng đã thoát chương trình.
+02/12/2025 02:34:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:35:38 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:36:02 - Người dùng đã thoát chương trình.
+02/12/2025 02:36:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:36:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:36:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:37:11 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:37:23 - Người dùng 'hoangtuan' Xử lý yêu cầu của 'builan quên mật khẩu' - 'Yêu cầu cấp lại mật khẩu'
+02/12/2025 02:38:17 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251202_023812.bak
+02/12/2025 02:38:25 - Người dùng đã thoát chương trình.
+02/12/2025 02:38:25 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:39:28 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:39:35 - Người dùng đã thoát chương trình.
+02/12/2025 02:39:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:41:41 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:42:02 - Người dùng đã thoát chương trình.
+02/12/2025 02:42:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:43:33 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:44:03 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+02/12/2025 02:44:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:44:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:44:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:46:11 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+02/12/2025 02:46:18 - Người dùng đã thoát chương trình.
+02/12/2025 02:46:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:54:38 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:54:49 - Người dùng đã thoát chương trình.
+02/12/2025 02:54:49 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 02:57:58 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 02:58:26 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251202_025823.bak
+02/12/2025 02:58:42 - User 'hoangtuan' đã PHỤC HỒI dữ liệu từ file: C:\Backup\BCorner_20251202_025823.bak
+02/12/2025 02:59:13 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 22:00:00
+02/12/2025 03:00:06 - [hoangtuan] đã thêm tài khoản mới: nguyennam (Nhân viên: TN06, Quyền: Nhân viên thu ngân)
+02/12/2025 03:00:14 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyennam', Quyen='', MaNV=''
+02/12/2025 03:00:48 - Người dùng 'hoangtuan' đã sửa thông tin nhân viên TN06 - Nguyễn Lê Trung
+02/12/2025 03:00:57 - Người dùng đã thoát chương trình.
+02/12/2025 03:00:57 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 03:03:13 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 03:03:28 - Người dùng 'hoangtuan' đã sửa thông tin nhân viên TN04 - Đào Minh Tâm
+02/12/2025 03:03:34 - Người dùng đã thoát chương trình.
+02/12/2025 03:03:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 03:04:08 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 03:04:22 - Người dùng đã thoát chương trình.
+02/12/2025 03:04:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+02/12/2025 03:05:58 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+02/12/2025 03:06:16 - Người dùng đã thoát chương trình.
+02/12/2025 03:06:16 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:30:29 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:31:02 - Người dùng đã thoát chương trình.
+03/12/2025 00:31:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:39:36 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:39:57 - Người dùng đã thoát chương trình.
+03/12/2025 00:39:57 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:42:48 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:43:28 - Người dùng đã thoát chương trình.
+03/12/2025 00:43:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:43:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:43:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:44:18 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:44:26 - Người dùng đã thoát chương trình.
+03/12/2025 00:44:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:45:29 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:45:35 - Người dùng đã thoát chương trình.
+03/12/2025 00:45:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:47:09 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:47:12 - Người dùng đã thoát chương trình.
+03/12/2025 00:47:12 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:47:23 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:47:23 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:47:40 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:47:44 - Người dùng đã thoát chương trình.
+03/12/2025 00:47:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:48:01 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:48:05 - Người dùng đã thoát chương trình.
+03/12/2025 00:48:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:48:23 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:49:25 - Người dùng đã thoát chương trình.
+03/12/2025 00:49:25 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:49:59 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:50:08 - Người dùng đã thoát chương trình.
+03/12/2025 00:50:08 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:50:25 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:50:54 - Người dùng đã thoát chương trình.
+03/12/2025 00:50:54 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 00:53:54 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 00:58:06 - Người dùng đã thoát chương trình.
+03/12/2025 00:58:06 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:03:04 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:05:00 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:05:21 - Người dùng đã thoát chương trình.
+03/12/2025 01:05:21 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:08:02 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:08:33 - Người dùng đã thoát chương trình.
+03/12/2025 01:08:33 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:10:00 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:10:07 - Người dùng đã thoát chương trình.
+03/12/2025 01:10:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:10:37 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:11:03 - Người dùng đã thoát chương trình.
+03/12/2025 01:11:03 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:11:15 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:11:15 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:11:37 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:11:57 - Người dùng đã thoát chương trình.
+03/12/2025 01:11:57 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:12:12 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:12:19 - Người dùng đã thoát chương trình.
+03/12/2025 01:12:19 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:12:48 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:12:52 - Người dùng đã thoát chương trình.
+03/12/2025 01:12:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:13:04 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:13:04 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:13:20 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:13:35 - Người dùng đã thoát chương trình.
+03/12/2025 01:13:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:14:07 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:14:18 - Người dùng đã thoát chương trình.
+03/12/2025 01:14:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:14:49 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:15:08 - Người dùng đã thoát chương trình.
+03/12/2025 01:15:08 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:15:42 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:16:03 - Người dùng đã thoát chương trình.
+03/12/2025 01:16:03 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:16:26 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:16:48 - Người dùng đã thoát chương trình.
+03/12/2025 01:16:48 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:18:06 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:19:02 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:19:49 - [builan] đã sửa NCC NCC00005: Tên: 'Lynnlen Shop' → 'Lynnlen Shop', Địa chỉ: '30/5C Thích Quảng Đức, Phường Đức Nhuận, TP.HCM' → '30/5C Thích Quảng Đức, Phường Đức Nhuận, TP.HCM', SĐT: '0943830913' → '0943830914', Hợp tác: 'True' → 'True'
+03/12/2025 01:20:01 - Người dùng đã thoát chương trình.
+03/12/2025 01:20:01 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:29:32 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:29:53 - Người dùng đã thoát chương trình.
+03/12/2025 01:29:53 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:30:33 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:30:52 - Người dùng đã thoát chương trình.
+03/12/2025 01:30:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:37:45 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:38:02 - Người dùng đã thoát chương trình.
+03/12/2025 01:38:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:38:23 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:38:37 - Người dùng đã thoát chương trình.
+03/12/2025 01:38:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:39:42 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:39:52 - Người dùng đã thoát chương trình.
+03/12/2025 01:39:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:40:38 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:40:52 - Người dùng đã thoát chương trình.
+03/12/2025 01:40:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:41:21 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:41:30 - Người dùng đã thoát chương trình.
+03/12/2025 01:41:30 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:41:53 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:41:59 - Người dùng đã thoát chương trình.
+03/12/2025 01:41:59 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:42:18 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:42:24 - Người dùng đã thoát chương trình.
+03/12/2025 01:42:24 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:42:40 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:42:44 - Người dùng đã thoát chương trình.
+03/12/2025 01:42:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:43:02 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:43:09 - Người dùng đã thoát chương trình.
+03/12/2025 01:43:09 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:44:16 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:44:31 - Người dùng đã thoát chương trình.
+03/12/2025 01:44:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:45:07 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:45:22 - Người dùng đã thoát chương trình.
+03/12/2025 01:45:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:46:02 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:46:23 - Người dùng đã thoát chương trình.
+03/12/2025 01:46:23 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:50:43 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:53:07 - Người dùng đã thoát chương trình.
+03/12/2025 01:53:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 01:58:44 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 01:59:13 - Người dùng đã thoát chương trình.
+03/12/2025 01:59:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:02:37 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:02:56 - Người dùng đã thoát chương trình.
+03/12/2025 02:02:56 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:03:49 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:04:03 - Người dùng đã thoát chương trình.
+03/12/2025 02:04:03 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:04:20 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:04:30 - Người dùng đã thoát chương trình.
+03/12/2025 02:04:30 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:04:46 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:04:56 - Người dùng đã thoát chương trình.
+03/12/2025 02:04:56 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:05:22 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:05:41 - Người dùng đã thoát chương trình.
+03/12/2025 02:05:41 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:05:53 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:06:07 - Người dùng đã thoát chương trình.
+03/12/2025 02:06:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:08:11 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:09:20 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:10:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:10:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:11:58 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:13:15 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:13:23 - Người dùng đã thoát chương trình.
+03/12/2025 02:13:23 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:13:48 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:13:54 - Người dùng đã thoát chương trình.
+03/12/2025 02:13:54 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:14:13 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:14:16 - Người dùng đã thoát chương trình.
+03/12/2025 02:14:16 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:14:37 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:14:42 - Người dùng đã thoát chương trình.
+03/12/2025 02:14:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:15:03 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:15:26 - Người dùng đã thoát chương trình.
+03/12/2025 02:15:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:16:55 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:17:14 - Người dùng đã thoát chương trình.
+03/12/2025 02:17:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:17:35 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:17:44 - Người dùng đã thoát chương trình.
+03/12/2025 02:17:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:18:00 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:18:21 - Người dùng đã thoát chương trình.
+03/12/2025 02:18:21 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:19:44 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:20:02 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 02:20:16 - Người dùng đã thoát chương trình.
+03/12/2025 02:20:16 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:21:38 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:21:45 - Người dùng đã thoát chương trình.
+03/12/2025 02:21:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:22:14 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:22:30 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 02:22:38 - Người dùng đã thoát chương trình.
+03/12/2025 02:22:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:25:26 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:25:49 - Người dùng đã thoát chương trình.
+03/12/2025 02:25:49 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:55:16 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:55:24 - Người dùng đã thoát chương trình.
+03/12/2025 02:55:24 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:55:50 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:55:55 - Người dùng đã thoát chương trình.
+03/12/2025 02:55:55 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:56:17 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:56:17 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 02:56:58 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 02:57:40 - Người dùng đã thoát chương trình.
+03/12/2025 02:57:40 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:00:30 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:00:36 - Người dùng đã thoát chương trình.
+03/12/2025 03:00:36 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:00:59 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:01:18 - Người dùng đã thoát chương trình.
+03/12/2025 03:01:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:02:09 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:02:26 - Người dùng đã thoát chương trình.
+03/12/2025 03:02:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:03:04 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:03:10 - Người dùng đã thoát chương trình.
+03/12/2025 03:03:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:03:32 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:03:45 - Người dùng đã thoát chương trình.
+03/12/2025 03:03:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:04:17 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:04:39 - Người dùng đã thoát chương trình.
+03/12/2025 03:04:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:06:31 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:07:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:07:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:08:04 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:08:22 - Người dùng đã thoát chương trình.
+03/12/2025 03:08:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:09:30 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:09:35 - Người dùng đã thoát chương trình.
+03/12/2025 03:09:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:10:16 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:11:12 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:11:36 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:11:43 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:12:55 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:13:01 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:13:25 - Người dùng đã thoát chương trình.
+03/12/2025 03:13:25 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:15:56 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:16:08 - Người dùng đã thoát chương trình.
+03/12/2025 03:16:08 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:18:00 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:18:08 - Người dùng đã thoát chương trình.
+03/12/2025 03:18:08 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:26:21 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:26:23 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:26:29 - Người dùng đã thoát chương trình.
+03/12/2025 03:26:29 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:26:43 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:26:43 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:27:06 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:27:08 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:27:37 - Người dùng đã thoát chương trình.
+03/12/2025 03:27:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:31:34 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:31:36 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:31:52 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:31:56 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:33:03 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:33:05 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:33:37 - Người dùng builan đã sửa CTKM: M0005
+03/12/2025 03:34:15 - Người dùng builan đã sửa CTKM: M0007
+03/12/2025 03:34:20 - Người dùng đã thoát chương trình.
+03/12/2025 03:34:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:35:15 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:35:16 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:35:34 - Người dùng đã thoát chương trình.
+03/12/2025 03:35:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:36:06 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:36:07 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:36:55 - [builan] ➕ Thêm chương trình KM M0008 - Sale toàn bộ gấu bông
+03/12/2025 03:37:04 - Người dùng builan đã sửa CTKM: M0008
+03/12/2025 03:37:07 - Người dùng builan đã sửa CTKM: M0008
+03/12/2025 03:37:10 - Người dùng đã thoát chương trình.
+03/12/2025 03:37:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:37:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:37:20 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:38:42 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:38:43 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:38:59 - Người dùng đã thoát chương trình.
+03/12/2025 03:38:59 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:41:26 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:41:27 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 03:41:35 - Người dùng đã thoát chương trình.
+03/12/2025 03:41:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 03:42:52 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 03:43:02 - Người dùng đã thoát chương trình.
+03/12/2025 03:43:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:01:25 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:01:26 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+03/12/2025 04:01:40 - Người dùng đã thoát chương trình.
+03/12/2025 04:01:40 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:02:00 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:02:22 - Người dùng đã thoát chương trình.
+03/12/2025 04:02:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:03:19 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:03:42 - Người dùng đã thoát chương trình.
+03/12/2025 04:03:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:07:23 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:08:18 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:08:35 - Người dùng đã thoát chương trình.
+03/12/2025 04:08:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:09:24 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:09:31 - Người dùng đã thoát chương trình.
+03/12/2025 04:09:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:10:33 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:10:43 - Người dùng đã thoát chương trình.
+03/12/2025 04:10:43 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:11:45 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:11:57 - Người dùng đã thoát chương trình.
+03/12/2025 04:11:57 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:12:19 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:12:30 - Người dùng đã thoát chương trình.
+03/12/2025 04:12:30 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:13:58 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:14:22 - Người dùng đã thoát chương trình.
+03/12/2025 04:14:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:15:10 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:15:29 - Người dùng đã thoát chương trình.
+03/12/2025 04:15:29 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:22:30 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:22:50 - Người dùng đã thoát chương trình.
+03/12/2025 04:22:50 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:23:35 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:23:44 - Người dùng đã thoát chương trình.
+03/12/2025 04:23:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:32:06 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:32:09 - Người dùng đã thoát chương trình.
+03/12/2025 04:32:09 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:33:15 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:33:28 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:34:03 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:34:04 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:34:05 - Người dùng đã thoát chương trình.
+03/12/2025 04:34:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:37:15 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:37:23 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:38:06 - Người dùng đã thoát chương trình.
+03/12/2025 04:38:06 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:43:57 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:44:03 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:44:10 - Người dùng đã thoát chương trình.
+03/12/2025 04:44:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:49:46 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:49:54 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:55:41 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:55:46 - Người dùng đã thoát chương trình.
+03/12/2025 04:55:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 04:56:07 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 04:56:15 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 04:56:46 - Người dùng đã thoát chương trình.
+03/12/2025 04:56:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:04:08 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 05:04:17 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 05:04:33 - Người dùng đã thoát chương trình.
+03/12/2025 05:04:33 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:05:13 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 05:05:22 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 05:05:25 - Người dùng đã thoát chương trình.
+03/12/2025 05:05:25 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:06:24 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 05:06:31 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 05:06:51 - Người dùng đã thoát chương trình.
+03/12/2025 05:06:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:07:43 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 05:07:54 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 05:08:36 - Người dùng đã thoát chương trình.
+03/12/2025 05:08:36 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:18:36 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 05:18:43 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+03/12/2025 05:18:47 - [builan] đã đăng xuất khỏi hệ thống.
+03/12/2025 05:18:55 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:19:00 - Mở ca mới: Ma_Ca=00041, Ma_Nv=TN01, Tg_BatDau=03/12/2025 5:19:00 AM, Tg_KetThuc=NULL, DoanhThu=NULL
+03/12/2025 05:20:13 - Người dùng đã thoát chương trình.
+03/12/2025 05:20:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:20:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:27:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:27:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:27:57 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:29:01 - Người dùng đã thoát chương trình.
+03/12/2025 05:29:01 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:31:17 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:35:14 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:35:41 - Người dùng đã thoát chương trình.
+03/12/2025 05:35:41 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:37:19 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:37:36 - Người dùng đã thoát chương trình.
+03/12/2025 05:37:36 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:39:53 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:40:04 - Người dùng đã thoát chương trình.
+03/12/2025 05:40:04 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:40:46 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:41:00 - Người dùng đã thoát chương trình.
+03/12/2025 05:41:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:41:33 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:41:46 - Người dùng đã thoát chương trình.
+03/12/2025 05:41:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:42:17 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:42:34 - Người dùng đã thoát chương trình.
+03/12/2025 05:42:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:43:01 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:43:11 - Người dùng đã thoát chương trình.
+03/12/2025 05:43:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:43:28 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:43:35 - Người dùng đã thoát chương trình.
+03/12/2025 05:43:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:43:56 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:44:10 - Người dùng đã thoát chương trình.
+03/12/2025 05:44:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:44:26 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:44:44 - Người dùng đã thoát chương trình.
+03/12/2025 05:44:44 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:45:08 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:45:27 - Người dùng đã thoát chương trình.
+03/12/2025 05:45:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:45:50 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:46:01 - Người dùng đã thoát chương trình.
+03/12/2025 05:46:01 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:46:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:46:14 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:46:32 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:48:50 - Người dùng đã thoát chương trình.
+03/12/2025 05:48:50 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:49:57 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:50:13 - Người dùng đã thoát chương trình.
+03/12/2025 05:50:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:51:11 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:52:27 - Người dùng đã thoát chương trình.
+03/12/2025 05:52:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 05:53:05 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+03/12/2025 05:53:56 - Người dùng đã thoát chương trình.
+03/12/2025 05:53:56 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:11:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:11:27 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:12:05 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 23:12:18 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+03/12/2025 23:12:24 - Người dùng đã thoát chương trình.
+03/12/2025 23:12:24 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:14:05 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 23:14:12 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+03/12/2025 23:14:45 - Người dùng đã thoát chương trình.
+03/12/2025 23:14:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:30:12 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 23:30:20 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+03/12/2025 23:31:05 - Người dùng đã thoát chương trình.
+03/12/2025 23:31:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:32:07 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 23:32:13 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+03/12/2025 23:33:00 - Người dùng đã thoát chương trình.
+03/12/2025 23:33:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:45:34 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 23:45:39 - Người dùng đã thoát chương trình.
+03/12/2025 23:45:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+03/12/2025 23:50:00 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+03/12/2025 23:50:11 - Người dùng 'builan' đã tạo báo cáo doanh thu NĂM: 2025
+03/12/2025 23:50:38 - Người dùng đã thoát chương trình.
+03/12/2025 23:50:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:11:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:11:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:12:38 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:13:07 - Người dùng đã thoát chương trình.
+04/12/2025 00:13:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:13:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:13:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:14:19 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:14:31 - Người dùng đã thoát chương trình.
+04/12/2025 00:14:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:18:35 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:19:03 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:19:16 - Người dùng đã thoát chương trình.
+04/12/2025 00:19:16 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:22:13 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:22:22 - Người dùng đã thoát chương trình.
+04/12/2025 00:22:22 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:23:02 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:23:10 - Người dùng đã thoát chương trình.
+04/12/2025 00:23:10 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:23:31 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:23:46 - Người dùng đã thoát chương trình.
+04/12/2025 00:23:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:25:01 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:25:01 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:39:45 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:39:49 - Người dùng đã thoát chương trình.
+04/12/2025 00:39:49 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:44:19 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 00:44:39 - Người dùng đã thoát chương trình.
+04/12/2025 00:44:39 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:47:24 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 00:47:42 - Người dùng đã thoát chương trình.
+04/12/2025 00:47:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:48:10 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 00:48:21 - Người dùng đã thoát chương trình.
+04/12/2025 00:48:21 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:48:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:48:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:49:37 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 00:49:52 - Người dùng đã thoát chương trình.
+04/12/2025 00:49:52 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:50:49 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 00:50:57 - Người dùng đã thoát chương trình.
+04/12/2025 00:50:57 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:56:00 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 00:56:03 - Người dùng đã thoát chương trình.
+04/12/2025 00:56:03 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:56:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:56:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:57:26 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 00:57:34 - Người dùng đã thoát chương trình.
+04/12/2025 00:57:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 00:59:27 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 01:03:08 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 01:03:18 - Người dùng đã thoát chương trình.
+04/12/2025 01:03:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:04:26 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 01:04:38 - Người dùng đã thoát chương trình.
+04/12/2025 01:04:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:07:39 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:07:54 - Người dùng đã thoát chương trình.
+04/12/2025 01:07:54 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:10:36 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:10:46 - Người dùng đã thoát chương trình.
+04/12/2025 01:10:46 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:15:12 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:15:18 - Người dùng đã thoát chương trình.
+04/12/2025 01:15:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:16:47 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:16:49 - [builan] đã đăng xuất khỏi hệ thống.
+04/12/2025 01:18:19 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:19:36 - Người dùng đã thoát chương trình.
+04/12/2025 01:19:36 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:19:36 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:19:52 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:20:58 - Người dùng đã thoát chương trình.
+04/12/2025 01:20:58 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:21:38 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:24:25 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:24:45 - Người dùng đã thoát chương trình.
+04/12/2025 01:24:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:26:14 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:27:03 - [builan] đã đăng xuất khỏi hệ thống.
+04/12/2025 01:27:12 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:27:25 - Người dùng đã thoát chương trình.
+04/12/2025 01:27:25 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:27:25 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:33:22 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:33:25 - [builan] đã đăng xuất khỏi hệ thống.
+04/12/2025 01:33:32 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:34:33 - Người dùng đã thoát chương trình.
+04/12/2025 01:34:33 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:34:33 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:38:09 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:38:31 - Người dùng đã thoát chương trình.
+04/12/2025 01:38:31 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:43:17 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:43:35 - Người dùng đã thoát chương trình.
+04/12/2025 01:43:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:45:47 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:45:51 - [builan] đã đăng xuất khỏi hệ thống.
+04/12/2025 01:45:57 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:46:18 - Người dùng đã thoát chương trình.
+04/12/2025 01:46:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:46:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:49:16 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:49:35 - Người dùng 'hoangtuan' đã thêm nhân viên mới: TN07 - dfgfg
+04/12/2025 01:49:44 - Người dùng 'hoangtuan' đã xóa nhân viên TN07 - dfgfg.
+04/12/2025 01:49:45 - Người dùng đã thoát chương trình.
+04/12/2025 01:49:45 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 01:51:19 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:51:32 - Người dùng 'hoangtuan' đã thêm nhân viên mới: TN07 - dggdg
+04/12/2025 01:51:37 - Người dùng 'hoangtuan' đã xóa nhân viên TN07 - dggdg.
+04/12/2025 01:55:32 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 01:57:18 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 01:59:13 - Người dùng đã thoát chương trình.
+04/12/2025 01:59:13 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:00:17 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:01:49 - Người dùng 'hoangtuan' đã thêm nhân viên mới: TN07 - Nguyễn Tiến Dương
+04/12/2025 02:03:19 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+04/12/2025 02:03:25 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:04:00 - Người dùng đã thoát chương trình.
+04/12/2025 02:04:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:04:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:06:04 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 02:07:33 - [builan] đã đăng xuất khỏi hệ thống.
+04/12/2025 02:07:39 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:11:27 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:11:30 - Người dùng đã thoát chương trình.
+04/12/2025 02:11:30 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:12:00 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:15:59 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:19:29 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:19:29 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:20:06 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:24:41 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:24:51 - Người dùng đã thoát chương trình.
+04/12/2025 02:24:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:27:19 - Người dùng 'hoangtuan' đã chọn chức năng Quên mật khẩu.
+04/12/2025 02:27:23 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:30:15 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:31:55 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyennam', Quyen='', MaNV=''
+04/12/2025 02:31:58 - [hoangtuan] đã xóa tài khoản: nguyennam
+04/12/2025 02:33:02 - [hoangtuan] đã thêm tài khoản mới: nguyennam (Nhân viên: TN06, Quyền: Nhân viên thu ngân)
+04/12/2025 02:35:22 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:37:50 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyennam', Quyen='', MaNV=''
+04/12/2025 02:39:48 - Người dùng đã thoát chương trình.
+04/12/2025 02:39:48 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:40:34 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:41:33 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyennam', Quyen='', MaNV=''
+04/12/2025 02:42:20 - [hoangtuan] đã sửa tài khoản 'nguyennam' (Nhân viên: TN06, Quyền: Nhân viên thu ngân)
+04/12/2025 02:44:38 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:45:21 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='nguyennam', Quyen='', MaNV=''
+04/12/2025 02:45:23 - [hoangtuan] đã xóa tài khoản: nguyennam
+04/12/2025 02:48:05 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:48:15 - Người dùng đã thoát chương trình.
+04/12/2025 02:48:15 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 02:49:21 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:50:29 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251204_024952.bak
+04/12/2025 02:52:37 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 02:57:27 - User 'hoangtuan' đã PHỤC HỒI dữ liệu từ file: C:\Backup\BCorner_20251204_024952.bak
+04/12/2025 03:00:07 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 03:02:13 - Người dùng 'hoangtuan' đã THIẾT LẬP lịch sao lưu (Hằng ngày) lúc 23:00:00
+04/12/2025 03:05:07 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 03:10:10 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 03:10:16 - Người dùng đã thoát chương trình.
+04/12/2025 03:10:16 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 03:10:43 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 03:11:21 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+04/12/2025 03:11:27 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 03:24:16 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 03:24:58 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+04/12/2025 03:25:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 03:25:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 03:25:00 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 15:44:32 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 15:50:24 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 15:50:34 - Người dùng đã thoát chương trình.
+04/12/2025 15:50:34 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 15:51:13 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 15:56:06 - Người dùng 'builan' đã chọn chức năng Quên mật khẩu.
+04/12/2025 15:56:12 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 15:59:07 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 15:59:17 - Người dùng đã thoát chương trình.
+04/12/2025 15:59:17 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 16:01:13 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 16:01:26 - Người dùng đã thoát chương trình.
+04/12/2025 16:01:26 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 16:04:08 - Người dùng 'Tên đăng nhập' đã chọn chức năng Quên mật khẩu.
+04/12/2025 16:04:17 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 16:05:15 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+04/12/2025 16:05:18 - Người dùng 'Tên đăng nhập' đã chọn chức năng Quên mật khẩu.
+04/12/2025 16:05:57 - Người dùng 'builan' đã gửi yêu cầu cấp lại mật khẩu (Mã NV: QL01, SDT: 0566745667) vào lúc 2025-12-04 16:05:57
+04/12/2025 16:06:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 16:06:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 16:06:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 16:06:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 20:11:45 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 20:12:02 - Người dùng đã thoát chương trình.
+04/12/2025 20:12:02 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 20:12:44 - Người dùng 'Tên đăng nhập' đã chọn chức năng Quên mật khẩu.
+04/12/2025 20:13:33 - Người dùng 'builan' đã gửi yêu cầu cấp lại mật khẩu (Mã NV: QL01, SDT: 0522965764) vào lúc 2025-12-04 20:13:33
+04/12/2025 20:18:00 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 20:26:18 - Tài khoản 'builan' đã đổi mật khẩu thành công.
+04/12/2025 20:26:36 - Tài khoản 'builan' đã đổi mật khẩu thành công.
+04/12/2025 20:27:38 - Người dùng 'builan' đã gửi yêu cầu hỗ trợ: "Không thêm mới nhà cung cấp được." vào lúc 2025-12-04 20:27:38
+04/12/2025 20:32:20 - [builan] đã đăng xuất khỏi hệ thống.
+04/12/2025 20:32:27 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 20:44:14 - [hoangtuan] đã đăng xuất khỏi hệ thống.
+04/12/2025 20:44:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 20:44:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 20:44:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 20:44:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 20:44:28 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 20:44:40 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 20:45:16 - Người dùng 'hoangtuan' Xử lý yêu cầu của 'builan quên mật khẩu' - 'Yêu cầu cấp lại mật khẩu'
+04/12/2025 20:49:01 - Người dùng 'hoangtuan' Xử lý yêu cầu của 'builan' - 'Không thêm mới nhà cung cấp được.'
+04/12/2025 20:56:07 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 20:56:15 - Người dùng đã thoát chương trình.
+04/12/2025 20:56:15 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 21:04:44 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+04/12/2025 21:05:20 - [hoangtuan] đã tìm kiếm tài khoản theo tiêu chí: TenDN='builan', Quyen='', MaNV=''
+04/12/2025 21:23:58 - Người dùng đã thoát chương trình.
+04/12/2025 21:23:58 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 21:24:09 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 21:28:40 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 21:34:41 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 21:42:10 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 21:48:07 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 21:53:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 21:53:37 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 22:02:47 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:07:26 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:12:41 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:16:32 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:16:35 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+04/12/2025 22:17:51 - Người dùng đã thoát chương trình.
+04/12/2025 22:17:51 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 22:18:35 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:18:38 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+04/12/2025 22:25:55 - [builan] ➕ Thêm chương trình KM M0009 - Sale toàn bộ túi
+04/12/2025 22:31:26 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:31:35 - Người dùng đã thoát chương trình.
+04/12/2025 22:31:35 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 22:36:10 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:36:12 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+04/12/2025 22:41:56 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:41:59 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+04/12/2025 22:46:38 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 22:46:40 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+04/12/2025 22:49:51 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:00:40 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:06:16 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:08:00 - Người dùng 'builan' đã tạo báo cáo doanh thu NGÀY: 01/03/2025
+04/12/2025 23:12:58 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:13:42 - Người dùng 'builan' đã tạo báo cáo doanh thu THÁNG: 03/2025
+04/12/2025 23:22:33 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:23:11 - Người dùng đã thoát chương trình.
+04/12/2025 23:23:11 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 23:23:44 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:24:18 - Người dùng 'builan' đã tạo báo cáo doanh thu NĂM: 2025
+04/12/2025 23:30:31 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:34:46 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+04/12/2025 23:34:49 - [builan] đã đăng xuất khỏi hệ thống.
+04/12/2025 23:34:56 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 23:35:07 - Người dùng đã thoát chương trình.
+04/12/2025 23:35:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 23:35:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 23:42:39 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 23:42:44 - Kết ca: Ma_Ca=00041, DoanhThu=374499.9000, Tg_KetThuc=04/12/2025 11:42:44 PM
+04/12/2025 23:43:42 - Người dùng đã thoát chương trình.
+04/12/2025 23:43:42 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+04/12/2025 23:45:38 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+04/12/2025 23:45:41 - Mở ca mới: Ma_Ca=00042, Ma_Nv=TN01, Tg_BatDau=04/12/2025 11:45:41 PM, Tg_KetThuc=NULL, DoanhThu=NULL
+04/12/2025 23:49:35 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:02:38 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:03:05 - Người dùng đã thoát chương trình.
+05/12/2025 00:03:05 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+05/12/2025 00:03:54 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:11:25 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:15:14 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:18:23 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:23:11 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:26:17 - Người dùng 'nguyenhuong' đã cập nhật điểm khách hàng: SĐT=0907234567, Điểm mới=2
+05/12/2025 00:26:19 - Người dùng đã thoát chương trình.
+05/12/2025 00:26:19 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+05/12/2025 00:26:58 - Đăng nhập thành công - Tài khoản: nguyenhuong, Quyền: Nhân viên thu ngân
+05/12/2025 00:30:43 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+05/12/2025 00:30:53 - Người dùng đã thoát chương trình.
+05/12/2025 00:30:53 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+05/12/2025 00:52:34 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+05/12/2025 00:52:38 - Người dùng đã thoát chương trình.
+05/12/2025 00:52:38 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+08/12/2025 12:43:34 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+08/12/2025 12:44:18 - Người dùng đã thoát chương trình.
+08/12/2025 12:44:18 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+11/12/2025 16:48:57 - Đăng nhập thành công - Tài khoản: builan, Quyền: Quản lý cửa hàng
+11/12/2025 16:48:58 - Đã cập nhật trạng thái khuyến mãi khi mở ứng dụng.
+11/12/2025 16:49:00 - [builan] đã đăng xuất khỏi hệ thống.
+11/12/2025 16:49:07 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+11/12/2025 16:49:15 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251211_164909.bak
+11/12/2025 16:49:24 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251211_164916.bak
+11/12/2025 16:49:51 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Backup\BCorner_20251211_164930.bak
+11/12/2025 16:50:01 - Người dùng đã thoát chương trình.
+11/12/2025 16:50:01 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+11/12/2025 16:50:01 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
+11/12/2025 16:52:53 - Đăng nhập thành công - Tài khoản: hoangtuan, Quyền: Quản trị viên
+11/12/2025 16:52:59 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Backup\BCorner_20251211_165256.bak
+11/12/2025 16:53:45 - Người dùng 'hoangtuan' đã sao lưu dữ liệu vào file: C:\Backup\BCorner_20251211_165329.bak
+11/12/2025 16:53:57 - User 'hoangtuan' đã PHỤC HỒI dữ liệu từ file: C:\Backup\BCorner_20251211_165329.bak
+11/12/2025 16:54:07 - Người dùng đã thoát chương trình.
+11/12/2025 16:54:07 - Chương trình đã được đóng bởi người dùng (biểu tượng X hoặc thoát hệ thống).
